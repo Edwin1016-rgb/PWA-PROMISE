@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopPay  Demo Promesas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+
+    <!-- Encabezado -->
+    <header>
+      <h1> ShopPay</h1>
+      <p>Demo de Promesas  Procesamiento de Pagos</p>
+    </header>
+
+    <!-- Selector de escenario -->
+    <section class="escenarios">
+      <h2>Selecciona el escenario a simular:</h2>
+      <div class="botones-escenario">
+        <button class="btn-escenario activo" data-escenario="success">
+           Pago exitoso
+        </button>
+        <button class="btn-escenario" data-escenario="offline">
+           Sin conexión
+        </button>
+        <button class="btn-escenario" data-escenario="invalid">
+           Tarjeta inválida
+        </button>
+      </div>
+    </section>
+
+    <!-- Formulario -->
+    <section class="formulario">
+      <h2>Datos del comprador</h2>
+      <form id="form-pago">
+
+        <label>Nombre completo
+          <input id="nombre" type="text" value="Carlos Mendoza" />
+        </label>
+
+        <label>Cédula
+          <input id="cedula" type="text" value="1712345678" />
+        </label>
+
+        <label>Número de tarjeta
+          <input id="tarjeta" type="text" value="4532 0151 1283 0366" />
+        </label>
+
+        <label>CVV
+          <input id="cvv" type="password" value="123" />
+        </label>
+
+        <button id="btn-pagar" type="submit"> Pagar $549.97</button>
+      </form>
+    </section>
+
+    <!-- Log de pasos -->
+    <section class="log-section">
+      <h2>Ejecución de promesas:</h2>
+      <ul id="log-pasos"></ul>
+    </section>
+
+    <!-- Resultado final -->
+    <div id="resultado" class="resultado" style="display:none"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
